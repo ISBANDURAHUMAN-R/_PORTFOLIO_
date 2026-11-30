@@ -95,13 +95,13 @@ flowchart TD
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO.git
+git clone https://github.com/ISBANDURAHUMAN-R/_PORTFOLIO_.git
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to the Project Folder
 
 ```bash
-cd CODSOFT_taskno_PORTFOLIO
+cd _PORTFOLIO_
 ```
 
 ### 3. Launch the Local Server
@@ -116,7 +116,8 @@ Visit:
 
 `http://localhost:8000`
 
-Alternatively, open `index.html` directly in a modern web browser.
+Alternatively, open `index.html` directly in your browser.
+
 
 ## ※ Developer
 
