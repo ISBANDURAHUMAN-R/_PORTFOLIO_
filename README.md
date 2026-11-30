@@ -1,67 +1,127 @@
+# ◈ PERSONAL PORTFOLIO — Developer Portfolio Website
+
 <p align="center">
-  <img src="assets/banner.png" alt="_PORTFOLIO_ Banner" width="100%">
+  <img src="assets/banner.png" alt="Personal Portfolio Banner" width="100%">
 </p>
 
-# ◈ Personal Portfolio Website
+<p align="center">
+  A multi-page developer portfolio showcasing projects, technical skills, academic background, achievements, and contact information.
+</p>
 
-[![CI](https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml)
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Responsive-Design-blue" alt="Responsive Design">
+</p>
 
-## ◆ About the Project
-This repository contains a multi-page personal developer portfolio built with semantic HTML5, CSS3, and JavaScript during the CodSoft Web Development Internship. It organizes technical projects, programming skills, academic background, and contact channels into an accessible web experience.
+<p align="center">
+  <a href="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml">
+    <img src="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml/badge.svg" alt="CI">
+  </a>
+</p>
+
+---
+
+## ✴︎ About
+
+This repository contains a multi-page personal developer portfolio built with semantic HTML5, CSS3, and JavaScript during the CodSoft Web Development Internship.
+
+It organizes technical projects, programming skills, academic background, achievements, and contact channels into an accessible and responsive web experience.
 
 ## ❖ Key Features
-- Modular multi-page structure separating Home, Projects, Skills, Experience, Achievements, and Contact sections.
-- Comprehensive technical skills matrix displaying proficiencies in AI, Python, web development, and databases.
-- Featured project showcase providing architectural summaries, technology tags, and direct repository links.
-- Responsive mobile navigation with CSS styling.
 
-## ◆ System Architecture
+- **Multi-Page Navigation:** Separate pages for Home, Projects, Skills, Experience, Achievements, and Contact.
+- **Technical Skills Matrix:** Displays proficiencies in AI, Python, web development, and databases.
+- **Project Showcase:** Presents featured projects with architectural summaries, technology tags, and direct repository links.
+- **Responsive Navigation:** Mobile-friendly navigation with CSS styling.
+- **Interactive Theme Controls:** Theme switching and preference storage.
+- **Scroll Animations:** Intersection Observer-based reveal effects.
+- **Contact Handling:** Client-side form validation and contact dispatching.
+
+## ➴ System Architecture
+
 ```mermaid
-graph TD
-    subgraph Navigation ["&nbsp; Multi-Page Static Site Architecture &nbsp;"]
-        Index["&nbsp; index.html &nbsp;<br/>&nbsp; Hero &amp; Overview &nbsp;"]
-        Projects["&nbsp; projects.html &nbsp;<br/>&nbsp; Repositories &nbsp;"]
-        Skills["&nbsp; skills.html &nbsp;<br/>&nbsp; Full-Stack &amp; AI &nbsp;"]
-        Experience["&nbsp; experience.html &nbsp;<br/>&nbsp; Career Timeline &nbsp;"]
-        Achievements["&nbsp; achievements.html &nbsp;<br/>&nbsp; Certifications &nbsp;"]
-        Contact["&nbsp; contact.html &nbsp;<br/>&nbsp; Social Channels &nbsp;"]
+flowchart TD
+    subgraph SITE["Multi-Page Static Website"]
+        A["Home - index.html"]
+        B["Projects - projects.html"]
+        C["Skills - skills.html"]
+        D["Experience - experience.html"]
+        E["Achievements - achievements.html"]
+        F["Contact - contact.html"]
     end
 
-    subgraph ClientCore ["&nbsp; Interactive Client Engine &nbsp;"]
-        NavRouter["&nbsp; Navigation Controller &nbsp;<br/>&nbsp; &amp; Active Highlighter &nbsp;"]
-        ThemeEngine["&nbsp; Theme Switcher &amp; &nbsp;<br/>&nbsp; Preference Store &nbsp;"]
-        ScrollObserver["&nbsp; Intersection Observer &nbsp;<br/>&nbsp; &amp; Reveal FX &nbsp;"]
-        FormHandler["&nbsp; Client Validation &amp; &nbsp;<br/>&nbsp; Contact Dispatcher &nbsp;"]
+    subgraph JS["Interactive Client Engine"]
+        G["Navigation Controller"]
+        H["Theme Switcher & Preference Store"]
+        I["Intersection Observer & Reveal Effects"]
+        J["Client Validation & Contact Dispatcher"]
     end
 
-    subgraph StylesheetLayer ["&nbsp; CSS3 Design System &nbsp;"]
-        Tokens["&nbsp; Design Tokens: &nbsp;<br/>&nbsp; Colors • Typography &nbsp;"]
-        Grid["&nbsp; CSS Grid Layout &nbsp;<br/>&nbsp; System &nbsp;"]
-        Responsive["&nbsp; Media Query &nbsp;<br/>&nbsp; Breakpoints &nbsp;"]
+    subgraph CSS["CSS3 Design System"]
+        K["Design Tokens - Colors & Typography"]
+        L["CSS Grid Layout"]
+        M["Responsive Media Queries"]
     end
 
-    Index & Projects & Skills & Experience & Achievements & Contact --> NavRouter
-    Index & Projects & Skills & Experience & Achievements & Contact --> ThemeEngine
-    Index & Projects & Skills & Experience & Achievements & Contact --> ScrollObserver
-    Contact --> FormHandler
-    Tokens --> Grid --> Responsive
+    A --> G
+    B --> G
+    C --> G
+    D --> G
+    E --> G
+    F --> G
+
+    SITE --> H
+    SITE --> I
+    F --> J
+
+    K --> L
+    L --> M
 ```
 
 ## ⬢ Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
 
-## § Requirements
+## ⟡ Requirements
+
 - Modern web browser
 
-## ▲ Installation & Execution
+## ▲ Installation
+
+### 1. Clone the Repository
+
 ```bash
-# Open index.html directly or serve locally
+git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd CODSOFT_taskno_PORTFOLIO
+```
+
+### 3. Launch the Local Server
+
+```bash
 python -m http.server 8000
 ```
-Open `http://localhost:8000` in your web browser.
+
+### 4. Open in Browser
+
+Visit:
+
+`http://localhost:8000`
+
+Alternatively, open `index.html` directly in a modern web browser.
 
 ## ※ Developer
-Developer: ISBANDU RAHUMAN R  
-GitHub: https://github.com/ISBANDURAHUMAN-R
+
+**Created, Developed & Owned by Isbandu Rahuman R**
+
+GitHub: [ISBANDURAHUMAN-R](https://github.com/ISBANDURAHUMAN-R)
+
+A multi-page personal portfolio built to showcase development projects, technical skills, and professional experience.
