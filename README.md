@@ -15,11 +15,7 @@
   <img src="https://img.shields.io/badge/Responsive-Design-blue" alt="Responsive Design">
 </p>
 
-<p align="center">
-  <a href="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml">
-    <img src="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_PORTFOLIO/actions/workflows/ci.yml/badge.svg" alt="CI">
-  </a>
-</p>
+
 
 ---
 
