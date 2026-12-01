@@ -7,6 +7,11 @@
 <p align="center">
   A multi-page developer portfolio showcasing projects, technical skills, academic background, achievements, and contact information.
 </p>
+<p align="center">
+  <a href="https://rahumanportfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT-LIVE_PORTFOLIO-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Live Portfolio">
+  </a>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
