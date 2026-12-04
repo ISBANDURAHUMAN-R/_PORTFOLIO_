@@ -70,14 +70,14 @@ const PROJECTS = [
   },
   {
   name: "KYOKKO",tag: "Gesture-Controlled Virtual Camera",
-  category: " Vision",
+  category: "Vision",
   year: "2026",
   status: "Active",
   description: "A gesture-controlled virtual webcam application that uses computer vision and hand gestures to control camera visibility, enabling users to create an interactive invisibility effect during video meetings and live camera sessions.",
   problem: "Traditional video conferencing applications provide limited creative control over camera visibility and visual presentation. Users who want dynamic camera effects or gesture-based interaction often need additional software, manual controls, or complex video editing workflows.",
   solution: "KYOKKO uses real-time hand gesture recognition and computer vision to detect user movements and control a virtual camera output. It applies an invisibility effect to the camera feed and provides a hands-free interaction experience for supported video conferencing applications.",
   tech: ["Python", "OpenCV", "MediaPipe", "Computer Vision", "Virtual Camera", "NumPy"],
-  github: "YOUR_KYOKKO_GITHUB_REPOSITORY_URL",
+  github: "https://github.com/ISBANDURAHUMAN-R/INVISIBILITY---KYOKKO",
   demo: null
 },
 ];
@@ -114,11 +114,12 @@ function initMobileDock() {
   if (!dock) return;
 
   const currentPath = window.location.pathname;
-  const fileName = currentPath.substring(currentPath.lastIndexOf("/") + 1) || "index.html";
+  const rawName = currentPath.substring(currentPath.lastIndexOf("/") + 1);
+  const normalizedCurrent = (rawName || "index").replace(/\.html$/i, "");
 
   dock.querySelectorAll(".dock-item").forEach((item) => {
-    const href = item.getAttribute("href");
-    if (href === fileName || (fileName === "" && href === "index.html")) {
+    const href = (item.getAttribute("href") || "").replace(/\.html$/i, "");
+    if (href === normalizedCurrent) {
       item.classList.add("active");
     } else {
       item.classList.remove("active");
@@ -284,39 +285,35 @@ function initProjectsPage() {
   const filterPills = document.querySelectorAll("#project-filters .filter-pill");
   const searchInput = document.getElementById("project-search");
   const cards = grid.querySelectorAll(".project-card");
-  const cards = grid.querySelectorAll(".project-card");
 
-// Dynamically calculate project category counts
-function updateCategoryCounts() {
-  const counts = {
-    all: cards.length + (featuredCard ? 1 : 0),
-    AI: featuredCard ? 1 : 0,
-    Vision: 0,
-    FullStack: 0
-  };
+  // Dynamically calculate project category counts
+  function updateCategoryCounts() {
+    const counts = {
+      all: cards.length + (featuredCard ? 1 : 0),
+      AI: featuredCard ? 1 : 0,
+      Vision: 0,
+      FullStack: 0
+    };
 
-  cards.forEach((card) => {
-    const category = card.dataset.category;
+    cards.forEach((card) => {
+      const category = card.dataset.category;
 
-    if (Object.prototype.hasOwnProperty.call(counts, category)) {
-      counts[category]++;
-    }
-  });
+      if (Object.prototype.hasOwnProperty.call(counts, category)) {
+        counts[category]++;
+      }
+    });
 
-  filterPills.forEach((pill) => {
-    const category = pill.dataset.filter || "all";
-    const countElement = pill.querySelector(".filter-count");
+    filterPills.forEach((pill) => {
+      const category = pill.dataset.filter || "all";
+      const countElement = pill.querySelector(".filter-count");
 
-    if (countElement && Object.prototype.hasOwnProperty.call(counts, category)) {
-      countElement.textContent = counts[category];
-    }
-  });
-}
+      if (countElement && Object.prototype.hasOwnProperty.call(counts, category)) {
+        countElement.textContent = counts[category];
+      }
+    });
+  }
 
-updateCategoryCounts();
-
-let activeCategory = "all";
-let searchQuery = "";
+  updateCategoryCounts();
 
   let activeCategory = "all";
   let searchQuery = "";
